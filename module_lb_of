@@ -1,0 +1,15 @@
+lb_of/
+│── __manifest__.py
+│── __init__.py
+│── models/
+│     ├── session.py
+│     ├── attendee.py
+│     ├── trainer.py
+│     └── course.py
+│── views/
+│     ├── session_views.xml
+│     ├── attendee_views.xml
+│     ├── trainer_views.xml
+│     └── course_views.xml
+│── security/
+│     ├── ir.model.access.csv
